@@ -1,67 +1,50 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Projects</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Projects — MOGOMOTSI LESELE</title>
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+  <nav class="navbar">
+    <a href="index.html" class="logo">MOGOMOTSI <span>LESELE</span></a>
+    <ul class="nav-links">
+      <li><a href="about.html">About</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="index.html#contact">Contact</a></li>
+      <li><a href="index.html">Home</a></li>
+    </ul>
+  </nav>
 
-    <nav>
-        <div class="logo">MOGOMOTSI <span>LESELE</span></div>
-        <ul>
-            <a href="about.html">About</a>
-            <a href="projects.html">projects</a>
-            <a href="contact.html">Contact</a>
-            <a href="index.html">Home</a>
-        </ul>
-    </nav>
-<style> 
-nav {
-    background: #567bc9;
-    padding: 14px 5%;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    position: sticky;
-    top: 0;
-    z-index: 10;
-}
+  <main class="page-wrapper">
+    <section class="card">
+      <h1>My Projects</h1>
+      <p class="bio">Here are some of the projects I've worked on:</p>
 
-nav.logo {
-    color: #fff;
-    font-weight: 700;
-    font-size: 1.1rem;
-    letter-spacing: 1px;
-}
+      <div class="section">
+        <h2>Project 1: Portfolio Website</h2>
+        <p>
+          This is a personal portfolio website that showcases my skills and projects. It was built
+          using HTML, CSS. The website is responsive and works well on both desktop and mobile
+          devices.
+        </p>
+      </div>
 
-nav.logo span {
-    color: #60a5fa;
-}
+      <div class="section">
+        <h2>Project 2: E-Commerce Website</h2>
+        <p>
+          This is an e-commerce website that allows users to browse products, add them to a cart,
+          and complete purchases. It was built using React and Node.js.
+        </p>
+      </div>
+    </section>
+  </main>
 
-nav ul {
-    list-style: none;
-    display: flex;
-    gap: 24px;
-}
+  <footer class="footer">
+    <p>&copy; 2026 Mogomotsi Lesele</p>
+  </footer>
 
-nav ul li a {
-    color: #d1d5db;
-    text-decoration: none;
-    font-size: 0.95rem;
-    transition: color 0.2s;
-}
-
-nav ul li a:hover {
-    color: #fff;
-}
-
-</style>
-    <h1>My Projects</h1>
-    <p>Here are some of the projects I've worked on:</p>
-    </h2>Project 1: Portfolio Website</h2>
-    <p>This is a personal portfolio website that showcases my skills and projects. It was built using HTML, CSS. The website is responsive and works well on both desktop and mobile devices.</p>
-    <h3>Project 2: E-Commerce Website</h3>
-    <p>This is an e-commerce website that allows users to browse products, add them to a cart, and complete purchases. It was built using React and Node.js.</p>
+  <script src="style.js"></script>
 </body>
 </html>
