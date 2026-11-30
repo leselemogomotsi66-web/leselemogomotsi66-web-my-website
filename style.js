@@ -15,19 +15,7 @@ card.innerHTML = "<h3>" + project.title + "</h3><p>" + project.description + "</
 grid.appendChild(card);
 });
 
-const form = document.querySelector("#contactForm");
-const message = document.querySelector("#formMessage");
-form.addEventListener("submit", function (event) {
-event.preventDefault();
-const name = document.querySelector("#name").value.trim();
-const text = document.querySelector("#message").value.trim();
-if (name === "" || text.length < 10) {
-message.textContent = "Please enter your name and a message of at least 10 characters.";
-return;
-}
-message.textContent = "Thanks, " + name + "! Your message was received.";
-form.reset();
-});
+
  
 
 const contactForm = document.getElementById("contactForm");
