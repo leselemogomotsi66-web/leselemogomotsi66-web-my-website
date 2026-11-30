@@ -17,17 +17,19 @@ grid.appendChild(card);
 
 
  
+document.addEventListener("DOMContentLoaded", function () {
+  const contactForm = document.getElementById("contactForm");
+  const formResponse = document.getElementById("formResponse");
 
-const contactForm = document.getElementById("contactForm");
-const formResponse = document.getElementById("formResponse");
+  if (!contactForm || !formResponse) return;
 
-if (contactForm) {
-  contactForm.addEventListener("submit", function (e) {
-    e.preventDefault(); // Stops page reload and redirect to index.html
+  contactForm.addEventListener("submit", function (event) {
+    event.preventDefault();
 
-    const nameInput = document.getElementById("name").value.trim();
-    formResponse.textContent = `Thanks, ${nameInput}! Your message was received.`;
+    const nameField = document.getElementById("name");
+    const nameValue = nameField ? nameField.value.trim() : "";
 
-    contactForm.reset(); // Clears Name, Email, Topic, and Message fields
+    formResponse.textContent = `Thanks, ${nameValue || "there"}! Your message was received.`;
+    contactForm.reset();
   });
-}
+});

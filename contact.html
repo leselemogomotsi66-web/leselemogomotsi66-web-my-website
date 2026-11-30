@@ -1,111 +1,51 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>contact</title>
-    
-</head>
-<style>
-nav {
-    background: #4876d8;
-    padding: 14px 5%;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    position: sticky;
-    top: 0;
-    z-index: 10;
-}
-
-nav.logo {
-    color: #fff;
-    font-weight: 700;
-    font-size: 1.1rem;
-    letter-spacing: 1px;
-}
-
-nav.logo span {
-    color: #60a5fa;
-}
-
-nav ul {
-    list-style: none;
-    display: flex;
-    gap: 24px;
-}
-
-nav ul li a {
-    color: #d1d5db;
-    text-decoration: none;
-    font-size: 0.95rem;
-    transition: color 0.2s;
-}
-
-nav ul li a:hover {
-    color: #fff;
-}
-
-</style>
-<nav>
-        <div class="logo">MOGOMOTSI <span>LESELE</span></div>
-        <ul>
-        <a href="about.html">About</a>
-        <a href="projects.html">projects</a>
-        <a href="contact.html">Contact</a>
-        <a href="index.html">Home</a>
-        </ul>
-    </nav>
-
-
-<h1>Contact Page</h1>
-<ul>
-    <li><a href="mailto:mogomotsi.leselie@gmail.com">mogomotsi.leselie@gmail.com</a></li>
-    <li><a href="tel:+1234567890">084 457 8901</a></li>
-    <li><a href="https://www.linkedin.com/in/example" target="_blank">LinkedIn</a></li>
-</ul>
-<!DOCTYPE html>
-<html lang="en">
-<head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Contact Me</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <main>
+  <main class="contact-container">
     <h1>Contact Me</h1>
 
+    <ul class="contact-info">
+      <li><strong>Phone:</strong> <a href="tel:0712345676">0712345676</a></li>
+      <li><strong>Email:</strong> <a href="mailto:tlotlokgwasi001@gmail.com">tlotlokgwasi001@gmail.com</a></li>
+      <li><strong>Location:</strong> 1322 Sedikos Street, Tlhabane, Rustenburg, 0299, South Africa</li>
+    </ul>
+
     <form id="contactForm">
-      <div>
+      <div class="form-group">
         <label for="name">Name</label>
         <input type="text" id="name" name="name" required />
       </div>
 
-      <div>
+      <div class="form-group">
         <label for="email">Email</label>
         <input type="email" id="email" name="email" required />
       </div>
 
-      <div>
+      <div class="form-group">
         <label for="topic">Topic</label>
-        <input type="text" id="topic" name="topic" />
+        <select id="topic" name="topic">
+          <option value="General question">General question</option>
+          <option value="Project idea">Project idea</option>
+          <option value="Feedback">Feedback</option>
+        </select>
       </div>
 
-      <div>
+      <div class="form-group">
         <label for="message">Message</label>
-        <textarea id="message" name="message" rows="4" required></textarea>
+        <textarea id="message" name="message" rows="5" required></textarea>
       </div>
 
-      <button type="submit">Send</button>
-      <p id="formResponse"></p>
+      <button type="submit" class="submit-btn">Send</button>
+      <p id="formResponse" class="form-response" aria-live="polite"></p>
     </form>
   </main>
 
   <script src="style.js"></script>
-</body>
-</html>
-
 </body>
 </html>
