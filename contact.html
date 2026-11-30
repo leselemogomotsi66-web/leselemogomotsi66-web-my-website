@@ -65,7 +65,47 @@ nav ul li a:hover {
     <li><a href="tel:+1234567890">084 457 8901</a></li>
     <li><a href="https://www.linkedin.com/in/example" target="_blank">LinkedIn</a></li>
 </ul>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Me</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main>
+    <h1>Contact Me</h1>
 
+    <form id="contactForm">
+      <div>
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" required />
+      </div>
+
+      <div>
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required />
+      </div>
+
+      <div>
+        <label for="topic">Topic</label>
+        <input type="text" id="topic" name="topic" />
+      </div>
+
+      <div>
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4" required></textarea>
+      </div>
+
+      <button type="submit">Send</button>
+      <p id="formResponse"></p>
+    </form>
+  </main>
+
+  <script src="style.js"></script>
+</body>
+</html>
 
 </body>
 </html>
