@@ -15,16 +15,17 @@ card.innerHTML = "<h3>" + project.title + "</h3><p>" + project.description + "</
 grid.appendChild(card);
 });
 
-const form = document.querySelector("#contactForm");
-const message = document.querySelector("#formMessage");
-form.addEventListener("submit", function (event) {
-event.preventDefault();
-const name = document.querySelector("#name").value.trim();
-const text = document.querySelector("#message").value.trim();
-if (name === "" || text.length < 10) {
-message.textContent = "Please enter your name and a message of at least 10 characters.";
-return;
+
+const contactForm = document.getElementById("contactForm");
+const formResponse = document.getElementById("formResponse");
+
+if (contactForm) {
+  contactForm.addEventListener("submit", function (e) {
+    e.preventDefault(); // Stops page reload and redirect to index.html
+
+    const nameInput = document.getElementById("name").value.trim();
+    formResponse.textContent = `Thanks, ${nameInput}! Your message was received.`;
+
+    contactForm.reset(); // Clears Name, Email, Topic, and Message fields
+  });
 }
-message.textContent = "Thanks, " + name + "! Your message was received.";
-form.reset();
-});
